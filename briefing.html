@@ -1,0 +1,92 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Weekly Briefing — Liam Ashworth</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,400;9..144,600;9..144,700&family=IBM+Plex+Mono:wght@400;500;600&family=IBM+Plex+Sans:wght@400;500;600&display=swap" rel="stylesheet">
+<style>
+    :root{
+      --ink:#16213D; --ink-soft:#4A5568; --paper:#F1F4F8; --paper-alt:#E4E9F0;
+      --rule:#B9C2D0; --brass:#A8823E; --forest:#2F6B4F; --rust:#8B3A2B;
+    }
+    *{box-sizing:border-box;}
+    html{scroll-behavior:smooth;}
+    body{margin:0;background:var(--paper);color:var(--ink);font-family:'IBM Plex Sans',Arial,sans-serif;line-height:1.6;}
+    @media (prefers-reduced-motion: reduce){ html{scroll-behavior:auto;} *{animation:none!important;transition:none!important;} }
+    .wrap{max-width:920px;margin:0 auto;padding:0 24px;}
+    header.site{border-bottom:2px solid var(--ink);padding:22px 0 14px;background:var(--paper);}
+    header.site .wrap{display:flex;justify-content:space-between;align-items:baseline;flex-wrap:wrap;gap:12px;}
+    .brand{font-family:'Fraunces',Georgia,serif;font-weight:600;font-size:1.3rem;letter-spacing:.01em;}
+    .brand small{display:block;font-family:'IBM Plex Mono',monospace;font-weight:400;font-size:.66rem;letter-spacing:.12em;text-transform:uppercase;color:var(--brass);margin-top:3px;}
+    nav.tabs{display:flex;gap:22px;font-family:'IBM Plex Mono',monospace;font-size:.82rem;letter-spacing:.03em;flex-wrap:wrap;}
+    nav.tabs a{color:var(--ink-soft);text-decoration:none;padding-bottom:4px;border-bottom:2px solid transparent;}
+    nav.tabs a:hover,nav.tabs a:focus-visible{color:var(--ink);border-color:var(--brass);}
+    nav.tabs a[aria-current="page"]{color:var(--ink);border-color:var(--ink);}
+    a{color:var(--ink);}
+    a:focus-visible,button:focus-visible{outline:3px solid var(--brass);outline-offset:2px;}
+    .folio{font-family:'IBM Plex Mono',monospace;font-size:.75rem;letter-spacing:.12em;color:var(--brass);text-transform:uppercase;margin-top:2em;}
+    h1{font-family:'Fraunces',Georgia,serif;font-size:clamp(1.7rem,4vw,2.5rem);line-height:1.15;margin:.3em 0 .3em;}
+    h2{font-family:'Fraunces',Georgia,serif;font-size:1.2rem;margin-top:1.4em;margin-bottom:.3em;}
+    p.lede{font-size:1.05rem;color:var(--ink-soft);max-width:62ch;}
+    p{max-width:70ch;}
+    .rule{border:none;border-top:1px solid var(--rule);margin:1.6em 0;}
+    .entry{margin-bottom:2.8em;}
+    .tag{display:inline-block;font-family:'IBM Plex Mono',monospace;font-size:.66rem;text-transform:uppercase;letter-spacing:.06em;padding:2px 9px;border:1px solid var(--brass);color:var(--brass);margin-bottom:.6em;}
+    .why{border-left:3px solid var(--brass);padding-left:14px;margin:.5em 0 1.4em;color:var(--ink-soft);font-size:.92rem;max-width:66ch;}
+    .disclaimer{font-size:.8rem;color:var(--ink-soft);border-top:1px solid var(--rule);margin-top:3em;padding-top:1.2em;max-width:none;}
+    footer.site{margin-top:4em;padding:24px 0 50px;border-top:2px solid var(--ink);}
+    footer.site .wrap{font-size:.85rem;color:var(--ink-soft);}
+    details.howto{margin-top:2.6em;border:1px dashed var(--rule);padding:16px 18px;background:#fff;}
+    details.howto summary{cursor:pointer;font-family:'IBM Plex Mono',monospace;font-size:.78rem;text-transform:uppercase;letter-spacing:.05em;color:var(--brass);}
+    details.howto ol{font-size:.9rem;color:var(--ink-soft);}
+    @media (max-width:640px){
+      nav.tabs{gap:14px;font-size:.75rem;}
+    }
+</style>
+</head>
+<body>
+<header class="site">
+  <div class="wrap">
+    <div class="brand">Liam Ashworth<small>Independent Research — Tokenised Assets</small></div>
+    <nav class="tabs">
+      <a href="index.html">Home</a>
+      <a href="tracker.html">Tracker</a>
+      <a href="memos.html">Memos</a>
+      <a href="briefing.html" aria-current="page">Briefings</a>
+    </nav>
+  </div>
+</header>
+
+<main class="wrap">
+  <p class="folio">Folio — Briefings</p>
+  <h1>Weekly briefing</h1>
+  <p class="lede">A running log of what happened in tokenisation and institutional DeFi</p>
+
+  <hr class="rule">
+
+  <div class="entry" id="week-2026-08-31">
+    <span class="tag">Week of 31 August – 4 September 2026</span>
+
+    <h2>Real-world asset tokenisation reaches $39 billion</h2>
+    <p>The tokenised asset market has grown by nearly 50% in 2026, while real-world asset (RWA) deposits in DeFi lending markets have tripled to $7.4 billion.</p>
+    <div class="why">Why it matters: This year's growth shows strong demand for usable tokenised assets; however, there remains a gap between market growth and composability. Pantera Capital found that only 12% of tokenised assets are truly composable on-chain instruments, with most acting as digital wrappers around traditional financial products.</div>
+
+    <h2>Solana is quietly becoming Wall Street's favourite blockchain</h2>
+    <p>Solana's real-world asset ecosystem has surpassed $18.5 billion, led by stablecoins and tokenised equities. Non-stablecoin RWAs hit an all-time high of $2.8 billion in May 2026, a figure that has since climbed to around $4.23 billion, increasing by 11.79% over the past month alone.</p>
+    <div class="why">Why it matters: Although most tokenised assets are locked in reserve rather than being actively used in decentralised finance, institutions are increasingly favouring the network's very low fees and rapid settlement speeds. Solana impressively captured 97% of all on-chain tokenised equities trading volume in the first half of 2026, a feat that has caught the attention of many observers.</div>
+
+    <h2>South Korea to begin tokenising assets by early 2027</h2>
+    <p>Regulators have set out a phased roadmap that moves tokenised securities closer to mainstream finance in South Korea, widening their use beyond fractional investment.</p>
+    <div class="why">Why it matters: Following recent plans announced by Japan and Singapore, South Korea is going all in, putting the country on a path towards a fully digital capital market.</div>
+  </div>
+
+  <p class="disclaimer">Sourced from public reporting and issuer/regulator announcements as of the dates shown. Not investment advice.</p>
+
+</main>
+
+<footer class="site"><div class="wrap">Liam Ashworth  · https://linkedin.com/in/liamgashworth — last updated 4 September 2026</div></footer>
+</body>
+</html>

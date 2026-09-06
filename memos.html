@@ -1,0 +1,130 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Research Memos — Liam Ashworth</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,400;9..144,600;9..144,700&family=IBM+Plex+Mono:wght@400;500;600&family=IBM+Plex+Sans:wght@400;500;600&display=swap" rel="stylesheet">
+<style>
+    :root{
+      --ink:#16213D; --ink-soft:#4A5568; --paper:#F1F4F8; --paper-alt:#E4E9F0;
+      --rule:#B9C2D0; --brass:#A8823E; --forest:#2F6B4F; --rust:#8B3A2B;
+    }
+    *{box-sizing:border-box;}
+    html{scroll-behavior:smooth;}
+    body{margin:0;background:var(--paper);color:var(--ink);font-family:'IBM Plex Sans',Arial,sans-serif;line-height:1.6;}
+    @media (prefers-reduced-motion: reduce){ html{scroll-behavior:auto;} *{animation:none!important;transition:none!important;} }
+    .wrap{max-width:920px;margin:0 auto;padding:0 24px;}
+    header.site{border-bottom:2px solid var(--ink);padding:22px 0 14px;background:var(--paper);}
+    header.site .wrap{display:flex;justify-content:space-between;align-items:baseline;flex-wrap:wrap;gap:12px;}
+    .brand{font-family:'Fraunces',Georgia,serif;font-weight:600;font-size:1.3rem;letter-spacing:.01em;}
+    .brand small{display:block;font-family:'IBM Plex Mono',monospace;font-weight:400;font-size:.66rem;letter-spacing:.12em;text-transform:uppercase;color:var(--brass);margin-top:3px;}
+    nav.tabs{display:flex;gap:22px;font-family:'IBM Plex Mono',monospace;font-size:.82rem;letter-spacing:.03em;flex-wrap:wrap;}
+    nav.tabs a{color:var(--ink-soft);text-decoration:none;padding-bottom:4px;border-bottom:2px solid transparent;}
+    nav.tabs a:hover,nav.tabs a:focus-visible{color:var(--ink);border-color:var(--brass);}
+    nav.tabs a[aria-current="page"]{color:var(--ink);border-color:var(--ink);}
+    a{color:var(--ink);}
+    a:focus-visible,button:focus-visible{outline:3px solid var(--brass);outline-offset:2px;}
+    .folio{font-family:'IBM Plex Mono',monospace;font-size:.75rem;letter-spacing:.12em;color:var(--brass);text-transform:uppercase;margin-top:2em;}
+    h1{font-family:'Fraunces',Georgia,serif;font-size:clamp(1.7rem,4vw,2.5rem);line-height:1.15;margin:.3em 0 .3em;}
+    h2{font-family:'Fraunces',Georgia,serif;font-size:1.4rem;margin-top:1.6em;margin-bottom:.5em;}
+    h3{font-family:'Fraunces',Georgia,serif;font-size:1.1rem;margin:1.2em 0 .4em;}
+    p.lede{font-size:1.05rem;color:var(--ink-soft);max-width:62ch;}
+    p{max-width:70ch;}
+    .rule{border:none;border-top:1px solid var(--rule);margin:1.6em 0;}
+    table{width:100%;border-collapse:collapse;font-size:.92rem;margin:1.2em 0;max-width:none;}
+    th,td{padding:10px 12px;text-align:left;border-bottom:1px solid var(--rule);vertical-align:top;}
+    th{font-family:'IBM Plex Mono',monospace;font-size:.7rem;text-transform:uppercase;letter-spacing:.06em;color:var(--ink-soft);font-weight:500;}
+    td.num,th.num{text-align:right;font-family:'IBM Plex Mono',monospace;}
+    .entry{margin-bottom:2.8em;}
+    .entry .meta{font-family:'IBM Plex Mono',monospace;font-size:.75rem;color:var(--ink-soft);text-transform:uppercase;letter-spacing:.05em;}
+    .tag{display:inline-block;font-family:'IBM Plex Mono',monospace;font-size:.66rem;text-transform:uppercase;letter-spacing:.06em;padding:2px 9px;border:1px solid var(--brass);color:var(--brass);margin-bottom:.6em;}
+    ul.plain{padding-left:1.1em;max-width:70ch;}
+    ul.plain li{margin-bottom:.5em;}
+    .disclaimer{font-size:.8rem;color:var(--ink-soft);border-top:1px solid var(--rule);margin-top:3em;padding-top:1.2em;max-width:none;}
+    footer.site{margin-top:4em;padding:24px 0 50px;border-top:2px solid var(--ink);}
+    footer.site .wrap{font-size:.85rem;color:var(--ink-soft);}
+    details.howto{margin-top:2.6em;border:1px dashed var(--rule);padding:16px 18px;background:#fff;}
+    details.howto summary{cursor:pointer;font-family:'IBM Plex Mono',monospace;font-size:.78rem;text-transform:uppercase;letter-spacing:.05em;color:var(--brass);}
+    details.howto ol{font-size:.9rem;color:var(--ink-soft);}
+    @media (max-width:640px){
+      nav.tabs{gap:14px;font-size:.75rem;}
+      table{font-size:.8rem;}
+      th,td{padding:8px 6px;}
+    }
+</style>
+</head>
+<body>
+<header class="site">
+  <div class="wrap">
+    <div class="brand">Liam Ashworth<small>Independent Research — Tokenized Assets</small></div>
+    <nav class="tabs">
+      <a href="index.html">Home</a>
+      <a href="tracker.html">Tracker</a>
+      <a href="memos.html" aria-current="page">Memos</a>
+      <a href="briefing.html">Briefings</a>
+    </nav>
+  </div>
+</header>
+
+<main class="wrap">
+  <p class="folio">Folio — Memos</p>
+  <h1>Research memos</h1>
+  <p class="lede">Short, dated investment notes</p>
+
+  <hr class="rule">
+
+  <div class="entry" id="memo-001">
+    <span class="tag">Memo 001</span>
+    <div class="meta">4 September 2026</div>
+    <h2>Tokenised bonds: How blockchain changes fixed income</h2>
+
+    <h3>Summary</h3>
+    <p>Tokenisation represents bonds as digital tokens on programmable ledgers, enabling near instant settlement, fractional ownership and automated servicing. Early live data from the ECB and market pilots shows tighter bid ask spreads and modestly lower borrowing costs for tokenised bonds versus matched conventional issues, though operational cost savings are not yet visible at small scale. The investment case rests on liquidity, collateral mobility and automation rather than a large yield pickup.</p>
+
+    <h3>Side-by-side</h3>
+    <table>
+      <thead><tr><th>Dimension</th><th>Conventional bonds</th><th class="num">Tokenised bonds</th></tr></thead>
+      <tbody>
+        <tr><td>Settlement cycle</td><td>	T plus 1 to T plus 2, business hours only</td><td>Near instant or minutes, potentially 24/7<td></tr>
+        <tr><td>Intermediaries</td><td>Multiple custodians, CSDs, messaging layers</td><td>Fewer handoffs, single shared ledger with programmable compliance</td></tr>
+        <tr><td>Coupon and corporate actions</td><td>Manual or batch processed, reliant on intermediaries</td><td>Automated via smart contracts, event triggered payments</td></tr>
+        <tr><td>Minimum ticket size</td><td>Often large, institutional sized</td><td>Divisible tokens enable smaller tickets, subject to local rules</td></tr>
+        <tr><td>Collateral use</td><td>	Pledged through traditional repo and margin systems, limited hours</td><td>Portable on chain, reusable across venues and protocols, extended hours</td></tr>
+        <tr><td>Secondary market liquidity</td><td>Fragmented venues, opaque RFQ flows</td><td>Potentially tighter spreads and deeper pools if adoption scales</td></tr>
+      </tbody>
+    </table>
+
+    <h3>What the evidence shows so far</h3>
+    <p>ECB analysis of matched tokenised and conventional bonds finds that tokenised issues trade with tighter bid ask spreads and slightly lower borrowing costs, indicating improved liquidity and cheaper funding for issuers. The same studies note no visible reduction in operational costs at current experimental scale, implying that most gains today come from market structure rather than back office savings. Industry pilots in Australia, Europe and Asia echo this, highlighting faster settlement, improved access to liquidity and the potential for cheaper borrowing as key benefits.</p>
+
+    <h3>How tokenisation helps bond markets</h3>
+    <p>Faster settlement and lower counterparty risk: On chain settlement can occur in minutes or seconds with atomic delivery versus payment, compressing the window between trade and settlement and reducing settlement fail risk. This frees up capital sooner and lowers the need for large settlement buffers.</p>
+    <p>Better collateral mobility and intraday liquidity: Tokenised bonds can be transferred and pledged on chain across jurisdictions and venues, enabling reuse of collateral for margin, repo and derivatives with extended or round the clock availability. The ECB now accepts certain DLT based marketable assets as eligible collateral in its credit operations, which should increase demand and liquidity for tokenised issues</p>
+    <p>Automation of the bond lifecycle: Smart contracts can automate coupon payments, principal redemption and other corporate actions, reducing manual processing and reconciliation across custodians and CSDs. Over time this could cut lifecycle costs, though early data suggests savings are modest until scale is reached.</p>
+    <p>Fractional access and broader investor base: Divisible tokens allow smaller ticket sizes, potentially opening institutional fixed income strategies to more investors and deepening demand. This is particularly relevant for corporate bonds where retail participation has been limited by high minimums and complex distribution</p>
+    <p>Transparency and auditability: Every transfer and payment is recorded on an immutable ledger, giving investors and regulators real time visibility into ownership, coupon flows and redemptions without relying solely on intermediaries. This can improve price discovery and reduce disputes over corporate actions.</p>
+    
+    <h3>The usage caveat</h3>
+    <p>Most benefits depend on scale, interoperability and regulatory clarity. Today many tokenised bond pilots remain small, fragmented across platforms and constrained by legacy plumbing. Without broad acceptance by CSDs, central banks and major dealers, liquidity gains may stay localised and operational savings limited</p>
+
+    <h3>Risk considerations</h3>
+    <ul class="plain">
+      <li><strong>Regulatory fragmentation</strong> - the EU has moved to accept DLT assets as collateral while the UK and US are still maturing their frameworks, creating uneven rules across regions</li>
+      <li><strong>Platform and smart contract risk</strong> - bugs, upgrade failures or governance disputes could disrupt payments or transfers, separate from the issuer credit risk.</li>
+      <li><strong>Liquidity concentration</strong> - if trading clusters on a few venues or tokens, stress could amplify price moves and impair collateral valuation.</li>
+    </ul>
+
+    <h3>View</h3>
+    <p>Tokenisation helps bond markets primarily by modernising settlement, collateral and servicing rather than by creating a new source of return. The near term case is tighter spreads, faster settlement and better collateral mobility, with automation and fractional access as secondary gains that should grow as the market scales.</p>
+  </div>
+
+  <p class="disclaimer">Educational / portfolio research only. Not investment advice. Figures approximate as of the dates noted; verify before relying on them.</p>
+
+</main>
+
+<footer class="site"><div class="wrap">Liam Ashworth · www.linkedin.com/in/liamgashworth — last updated 4 September 2026</div></footer>
+</body>
+</html>
